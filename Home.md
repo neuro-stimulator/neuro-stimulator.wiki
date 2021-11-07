@@ -5,4 +5,4 @@ This wiki will provide technical informations to hardware part of system for neu
 Links to other parts of the system:
 * client: https://github.com/neuro-stimulator/neuro-client/wiki
 * backend: https://github.com/neuro-stimulator/neuro-server/wiki
-* asset-player: https://github.com/neuro-stimulator-neuro-player/wiki
+* asset-player: https://github.com/neuro-stimulator/neuro-player/wiki
